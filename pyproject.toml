@@ -41,7 +41,7 @@ dev = [
     "pytest-cov==7.1.0",
     "mypy==2.5.0",
     "ruff==0.17.8",
-    "pypdfium2==5.16.0",
+    "pypdfium2==5.16.1",
 ]
 # The visual regression bench in tools/visual, run in Docker
 visual = [
