@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Support for Python 3.15.
+
 ### Fixed
 
 - A BMP icon with color masks draws whole. Visio writes the offset of its pixels without the masks, and

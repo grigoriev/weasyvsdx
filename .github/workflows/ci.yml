@@ -42,7 +42,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.11", "3.12", "3.13", "3.14"]
+        python-version: ["3.11", "3.12", "3.13", "3.14", "3.15"]
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -90,7 +90,7 @@ jobs:
           persist-credentials: false
 
       - name: Run tests with libvisio 0.1.11
-        run: make test BASE="python:3.14-slim-trixie" LIBVISIO=0.1.11
+        run: make test BASE="python:3.15-slim-trixie" LIBVISIO=0.1.11
 
   sonar:
     runs-on: ubuntu-latest
