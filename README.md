@@ -26,7 +26,7 @@ tools take some 41 MB on Debian.
 
 ## Installation
 
-weasyvsdx runs on CPython 3.11 to 3.14.
+weasyvsdx runs on CPython 3.11 to 3.15.
 
 Install the tools of libvisio, and emf2svg for the EMF images that many drawings hold. On Debian 13 and
 Ubuntu 24.04, which have the libvisio weasyvsdx needs (see "libvisio version"):

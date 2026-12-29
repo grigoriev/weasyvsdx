@@ -2,7 +2,7 @@
 IMAGE ?= weasyvsdx-test
 # The libvisio of the images: 0.1.7, or 0.1.11 from Debian testing
 LIBVISIO ?= 0.1.7
-BASE ?= python:3.14-slim-trixie@sha256:a2b82f3c48559aa0a8446d9af49826b6e2b2016f4cd2afabfe6013ec53729170
+BASE ?= python:3.15-slim-trixie@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 # The Azure diagrams and their references stay outside the repository, see tools/corpus/azure.py
 CACHE ?= $(HOME)/.cache/weasyvsdx
 RUN = docker run --rm --volume "$(CURDIR):/src"

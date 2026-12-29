@@ -12,7 +12,7 @@ do the parsing, each in a process of its own. weasysvg draws the text, which wea
 
 ## Tech Stack
 
-- **Python**: 3.11+, CPython only (the target services run 3.14)
+- **Python**: 3.11+, CPython only (the target services run 3.15)
 - **Package Manager**: uv
 - **Build Backend**: hatchling, `src/` layout
 - **Linting/Formatting**: ruff, line length 240
@@ -132,7 +132,7 @@ their icons may not be redistributed.
 
 ## CI/CD
 
-- **CI** (`ci.yml`): actionlint and zizmor; ruff and mypy on the runner; tests on Python 3.11 to 3.14
+- **CI** (`ci.yml`): actionlint and zizmor; ruff and mypy on the runner; tests on Python 3.11 to 3.15
   through `make test`, in `Dockerfile.test`, with libvisio 0.1.7 of Debian 13; `test-libvisio` runs them once
   more with 0.1.11 of Debian testing (`make test LIBVISIO=0.1.11`); SonarCloud on the `coverage.xml` of
   `make test`; build. The runner would take the libvisio of its Ubuntu.
